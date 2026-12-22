@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./overcast-banner.png" width="100%" alt="Overcast — Open Innovation">
+<img src="./overcasth-banner.png" width="100%" alt="Overcast — Open Innovation">
 
 <br>
 
