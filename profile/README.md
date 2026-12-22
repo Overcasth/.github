@@ -9,8 +9,6 @@
 
 </div>
 
-## About Overcast
-
 **Overcast** is an independent organisation focused on open innovation, software development and building meaningful projects.
 
 We believe in creating, sharing and improving ideas through open-source collaboration.
