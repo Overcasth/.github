@@ -1,28 +1,28 @@
-<div align="center"><img src="assets/overcasth-banner.png" width="100%" alt="Overcasth — Open Innovation"><br>""Website" (https://img.shields.io/badge/Website-fasterwhale.com-00D6A0?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://www.fasterwhale.com)
-""Telegram" (https://img.shields.io/badge/Telegram-Contact-00D6A0?style=for-the-badge&logo=telegram&logoColor=white)" (https://t.me/xspes)
+<div align="center">"Overcast" (./overcast-banner.png)
 
-</div>About Overcasth
+Open Innovation
 
-Overcasth is an independent organisation focused on open innovation, software development and building meaningful projects.
+An independent organisation building open-source projects and innovative solutions.
 
-We believe in creating, sharing and improving ideas through open-source collaboration.
+"Website" (https://www.fasterwhale.com) · "Telegram: @xspes" (https://t.me/xspes)
 
-Our Focus
+</div>---
 
-- Open-source projects
-- Software and application development
+About
+
+Overcast is driven by creativity, collaboration and the pursuit of meaningful innovation. We build and maintain projects that encourage openness, practical solutions and continuous improvement.
+
+Focus Areas
+
+- Open-source development
+- Software and applications
 - Android development
 - Developer tools and infrastructure
-- Community collaboration
-
-Connect With Us
-
-- Website: https://www.fasterwhale.com
-- Telegram: "@xspes" (https://t.me/xspes)
+- Community-driven projects
 
 ---
 
-<div align="center">Overcasth — Open Innovation
+<div align="center">Overcast
 
 Independent minds. Shared vision.
 
